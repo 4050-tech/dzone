@@ -1,0 +1,2 @@
+This is the DI Tech Solutions Portal theme screenshot placeholder.
+Replace screenshot.png with an actual 1200x900 screenshot of your portal.
